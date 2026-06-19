@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files (NEVER upload these - contains passwords)
+.env
+backend/.env
+
+# Build files
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
